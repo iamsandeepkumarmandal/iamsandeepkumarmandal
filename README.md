@@ -44,3 +44,38 @@
 📩 sandeepkumarmandal.work@gmail.com
 
 *Currently open to Frontend Tech Lead and Engineering Lead roles — remote or India-based.*
+
+---
+
+## 🚀 Featured Project — Vue.js Job Board
+
+A focused job board built to simplify discovery of Vue.js opportunities across companies and startups.
+
+### 🧩 Overview
+
+* Curates Vue.js-specific roles to reduce noise from generic job platforms
+* Designed with a clean, fast UI for quick job discovery
+* Built as part of my effort to contribute to the Vue ecosystem
+
+### 🛠 Tech Stack
+
+* Vue 3
+* TypeScript
+* (Add: API / scraping / backend if applicable)
+
+### ✨ Highlights
+
+* 📌 Focused on frontend & Vue-centric roles
+* ⚡ Lightweight and performance-oriented
+* 🎯 Developer-first UX (quick scan, minimal friction)
+
+### 🌍 Live Project
+
+👉 https://vuecareers.org
+
+### 📈 Future Improvements
+
+* Job alerts / subscriptions
+* Better filtering & search
+* Company insights for candidates
+
