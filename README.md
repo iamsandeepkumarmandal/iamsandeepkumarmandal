@@ -1,6 +1,6 @@
 # Hi, I'm Sandeep 👋
 
-**Frontend Tech Lead** · 10+ years building fast, scalable, production-grade web applications
+**Frontend Tech Lead** · 11+ years building fast, scalable, production-grade web applications
 
 ![Open to work](https://img.shields.io/badge/🟠_Status-Open_to_Lead_roles-ff6200?style=flat-square)
 
